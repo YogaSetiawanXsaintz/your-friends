@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Your Friends - Teman Virtual Melayang di HP Android</title>
+  <meta name="description" content="Your Friends adalah teman virtual berbentuk karakter robot yang melayang di atas semua aplikasi di HP Android. Chat AI, room chat bareng teman, dan pengingat 3 langkah. Gratis untuk Android 7.0+.">
+  <meta name="theme-color" content="#0D1117">
+
+  <!-- Open Graph (rapi saat link dibagikan ke WhatsApp dll.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Friends - Teman Virtual Melayang di HP Android">
+  <meta property="og:description" content="Asisten Teman Yang Siap Membantumu Mengudara. Karakter robot melayang, Chat AI, room chat bareng teman, dan pengingat 3 langkah. Gratis untuk Android 7.0+.">
+  <meta property="og:image" content="images/0_ikon_aplikasi.png">
+
+  <link rel="icon" type="image/png" href="images/0_ikon_aplikasi.png">
+  <link rel="apple-touch-icon" href="images/0_ikon_aplikasi.png">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Ikon -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#konten">Langsung ke konten</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <nav class="container nav-inner" aria-label="Navigasi utama">
+    <a href="#hero" class="brand">
+      <img src="images/0_ikon_aplikasi.png" alt="Logo Your Friends" class="brand-logo" width="40" height="40">
+      <span class="brand-name">Your&nbsp;<span class="text-gradient">Friends</span></span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#fitur">Fitur</a></li>
+      <li><a href="#galeri">Galeri</a></li>
+      <li><a href="#tutorial">Tutorial</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu" aria-expanded="false" aria-controls="nav-links">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="konten">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true">
+      <span class="orb orb-cyan"></span>
+      <span class="orb orb-green"></span>
+      <span class="hero-grid-lines"></span>
+    </div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <div class="hero-icon reveal">
+          <img src="images/0_ikon_aplikasi.png" alt="Ikon aplikasi Your Friends — karakter robot astronot" class="float-slow" width="104" height="104">
+        </div>
+
+        <span class="badge reveal">
+          <i class="fa-solid fa-robot" aria-hidden="true"></i>
+          Teman virtual di Android &middot; Gratis
+        </span>
+
+        <h1 class="hero-title reveal">Your <span class="text-gradient">Friends</span></h1>
+
+        <p class="hero-slogan reveal">Asisten Teman Yang Siap Membantumu <span class="text-gradient">Mengudara</span></p>
+
+        <p class="hero-desc reveal">
+          Karakter robot mungil yang melayang di atas <strong>semua aplikasi</strong> di HP-mu.
+          Dia bisa diajak ngobrol lewat Chat AI, menyampaikan pesan dari room teman,
+          dan mengingatkan jadwalmu &mdash; kapan pun kamu butuh dia.
+        </p>
+
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary btn-lg is-disabled" id="btn-download" href="#" aria-disabled="true" rel="noopener" target="_blank">
+            <i class="fa-brands fa-android" aria-hidden="true"></i>
+            <span>Download APK</span>
+          </a>
+          <a class="btn btn-ghost btn-lg" href="#tutorial">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            <span>Lihat Tutorial</span>
+          </a>
+        </div>
+
+        <p class="dl-meta reveal">
+          <span class="dl-status" id="dl-status"><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> Segera hadir</span>
+          <span class="dl-url">Link APK nantinya: <code>http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk</code></span>
+        </p>
+
+        <ul class="hero-chips reveal" aria-label="Ringkasan singkat">
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> 100% gratis</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Android 7.0 ke atas</li>
+          <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Melayang di semua aplikasi</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal">
+        <!-- Gelembung chat animasi, muncul bergantian -->
+        <div class="float-bubbles" aria-hidden="true">
+          <div class="float-bubble fb-1"><i class="fa-solid fa-robot" aria-hidden="true"></i> Halo! Aku teman barumu&nbsp;<span class="wave">&#128075;</span></div>
+          <div class="float-bubble fb-2"><i class="fa-solid fa-bell" aria-hidden="true"></i> Jangan lupa minum air, ya!</div>
+          <div class="float-bubble fb-3"><i class="fa-solid fa-user-group" aria-hidden="true"></i> Rizky: "gas main jam 8?" <span class="mini-btn">Balas</span></div>
+        </div>
+
+        <div class="phone phone-hero float-slow">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <div class="phone-screen">
+            <img src="images/2_karakter_melayang.png" alt="Karakter robot Your Friends melayang di layar HP dengan gelembung pesan room berisi tombol Balas dan Buka room" width="360" height="760">
+          </div>
+        </div>
+        <div class="phone-glow" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FITUR ============ -->
+  <section class="section features" id="fitur">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-star" aria-hidden="true"></i> Fitur Utama</span>
+        <h2>Satu karakter, <span class="text-gradient">lima keajaiban</span></h2>
+        <p>Semua yang kamu butuhkan untuk menemani harimu &mdash; dari teman ngobrol sampai pengingat jadwal.</p>
+      </header>
+
+      <!-- Fitur 1 -->
+      <article class="feature-card reveal">
+        <div class="feature-copy">
+          <span class="feature-icon"><i class="fa-solid fa-robot" aria-hidden="true"></i></span>
+          <h3>1. Karakter Melayang</h3>
+          <p>Teman virtualmu melayang di atas semua aplikasi &mdash; sementara kamu main game, scrolling, atau nonton.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-hand-pointer" aria-hidden="true"></i> Bisa digeser ke mana saja sesuka hatimu</li>
+            <li><i class="fa-solid fa-face-laugh-squint" aria-hidden="true"></i> Diketuk memunculkan teks lucu</li>
+            <li><i class="fa-solid fa-moon" aria-hidden="true"></i> Tertidur ("Zzz") kalau 5 menit tidak disentuh</li>
+            <li><i class="fa-solid fa-person-running" aria-hidden="true"></i> Bergerak sendiri: jalan &amp; lompat kecil</li>
+            <li><i class="fa-solid fa-image" aria-hidden="true"></i> Gambar bisa diganti dari galeri (PNG/GIF), ukurannya bisa diatur</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="phone phone-sm">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="images/2_karakter_melayang.png" alt="Karakter melayang di atas aplikasi lain dengan gelembung pesan" loading="lazy" width="360" height="760">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fitur 2 -->
+      <article class="feature-card reverse reveal">
+        <div class="feature-copy">
+          <span class="feature-icon fi-green"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+          <h3>2. Chat AI</h3>
+          <p>Butuh teman curhat atau sekadar tanya apa saja? Tekan lama karakter dan mulai mengobrol.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-hand-point-left" aria-hidden="true"></i> Tekan lama karakter untuk bertanya</li>
+            <li><i class="fa-solid fa-comment-dots" aria-hidden="true"></i> Jawaban muncul langsung di gelembung</li>
+            <li><i class="fa-solid fa-id-badge" aria-hidden="true"></i> Nama, panggilan, dan sifat AI bisa diatur di menu Kepribadian AI</li>
+            <li><i class="fa-solid fa-lock" aria-hidden="true"></i> Pengaturan AI dikunci dengan PIN 4 angka</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="phone phone-sm">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="images/3_chat_ai.png" alt="Layar Chat AI: pertanyaan diketik dan jawaban muncul di gelembung" loading="lazy" width="360" height="760">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fitur 3 -->
+      <article class="feature-card reveal">
+        <div class="feature-copy">
+          <span class="feature-icon"><i class="fa-solid fa-user-group" aria-hidden="true"></i></span>
+          <h3>3. Room Chat Bareng Teman</h3>
+          <p>Buat room, undang teman lewat kode, dan ngobrol bersama &mdash; pesannya tetap muncul di gelembung karakter.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Bisa membuat banyak room, tiap room punya nama</li>
+            <li><i class="fa-solid fa-ticket" aria-hidden="true"></i> Gabung pakai kode undangan berformat <code>YF-XXXX-XXXX</code></li>
+            <li><i class="fa-solid fa-eye-slash" aria-hidden="true"></i> Kode selalu tersamar (<code>YF-&bull;&bull;&bull;&bull;-&bull;&bull;&bull;&bull;</code>) dan hanya terlihat 30 detik di layar Bagikan</li>
+            <li><i class="fa-solid fa-reply" aria-hidden="true"></i> Pesan semua room muncul di gelembung dengan label nama room &mdash; balas langsung lewat tombol "Balas" tanpa membuka room</li>
+            <li><i class="fa-solid fa-signal" aria-hidden="true"></i> Lihat siapa yang online dan kapan terakhir dilihat</li>
+            <li><i class="fa-solid fa-users" aria-hidden="true"></i> Maksimal 20 anggota per room; pesan otomatis terhapus setelah 7 hari tidak aktif</li>
+            <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Pemilik bisa ganti nama room, ganti kode (kode lama langsung tidak berlaku), dan hapus room; anggota bisa keluar</li>
+          </ul>
+          <div class="code-demo" id="code-demo">
+            <span class="code-demo-label">Contoh layar Bagikan kode</span>
+            <div class="code-demo-row">
+              <code class="masked" id="code-demo-value">YF-&bull;&bull;&bull;&bull;-&bull;&bull;&bull;&bull;</code>
+              <button type="button" class="btn btn-mini" id="code-demo-btn"><i class="fa-solid fa-eye" aria-hidden="true"></i> Lihat kode</button>
+            </div>
+          </div>
+        </div>
+        <div class="feature-visual">
+          <div class="phone phone-sm">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="images/5_room_obrolan.png" alt="Isi obrolan di dalam room bersama teman" loading="lazy" width="360" height="760">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fitur 4 -->
+      <article class="feature-card reverse reveal">
+        <div class="feature-copy">
+          <span class="feature-icon fi-green"><i class="fa-solid fa-bell" aria-hidden="true"></i></span>
+          <h3>4. Pengingat 3 Langkah</h3>
+          <p>Bikin pengingat semudah menjawab tiga pertanyaan: <strong>Apa? &rarr; Kapan? &rarr; Suara</strong>.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-calendar-day" aria-hidden="true"></i> Sekali (hari ini / besok / pilih tanggal), setiap hari, atau hari tertentu (mis. Senin&ndash;Jumat)</li>
+            <li><i class="fa-solid fa-volume-high" aria-hidden="true"></i> Suara bisa on/off, bisa pakai suara sendiri (mp3/wav, maks 5 MB), plus getar</li>
+            <li><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i> Bisa diedit dan dihapus kapan saja</li>
+            <li><i class="fa-solid fa-toggle-on" aria-hidden="true"></i> Ada saklar on/off untuk mematikan sementara</li>
+            <li><i class="fa-solid fa-mobile-screen" aria-hidden="true"></i> Tetap berbunyi lewat notifikasi walaupun karakter ditutup</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="phone phone-sm">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="images/8_pengingat_daftar.png" alt="Daftar pengingat dengan tombol Edit, Hapus dan saklar on/off" loading="lazy" width="360" height="760">
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Fitur 5 -->
+      <article class="feature-card reveal">
+        <div class="feature-copy">
+          <span class="feature-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></span>
+          <h3>5. Efek &amp; Interaksi</h3>
+          <p>Hias karakter dan gelembungnya sesuai selera kamu &mdash; semuanya dari satu menu.</p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-droplet" aria-hidden="true"></i> Warna gelembung dan teks</li>
+            <li><i class="fa-solid fa-comment" aria-hidden="true"></i> Teks saat diketuk &amp; teks saat tidur</li>
+            <li><i class="fa-solid fa-up-down-left-right" aria-hidden="true"></i> Ukuran dan gerak karakter</li>
+            <li><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Getar dan suara saat disentuh</li>
+            <li><i class="fa-solid fa-brain" aria-hidden="true"></i> Kepribadian AI: nama, panggilan, dan sifatnya</li>
+          </ul>
+        </div>
+        <div class="feature-visual">
+          <div class="phone phone-sm">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <div class="phone-screen">
+              <img src="images/1_menu_utama.png" alt="Menu utama aplikasi Your Friends dengan pilihan Tampilkan Hewan dan Efek & Interaksi" loading="lazy" width="360" height="760">
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ GALERI ============ -->
+  <section class="section gallery" id="galeri">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-images" aria-hidden="true"></i> Galeri</span>
+        <h2>Lihat langsung <span class="text-gradient">tiap layarnya</span></h2>
+        <p>Geser ke samping untuk menjelajahi semua tampilan aplikasi Your Friends.</p>
+      </header>
+
+      <div class="carousel reveal" id="carousel">
+        <button class="carousel-btn prev" id="car-prev" aria-label="Geser ke screenshot sebelumnya"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+
+        <div class="carousel-viewport" id="car-viewport" tabindex="0" aria-label="Galeri screenshot, geser horizontal">
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/1_menu_utama.png" alt="Menu utama aplikasi" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Menu Utama</strong><span>Semua kontrol utama di satu tempat: Tampilkan Hewan, Chat AI, Room, dan lainnya.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/2_karakter_melayang.png" alt="Karakter melayang di layar HP" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Karakter Melayang</strong><span>Melayang di atas aplikasi lain; pesan room masuk ke gelembung lengkap dengan tombol "Balas" &amp; "Buka room".</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/3_chat_ai.png" alt="Layar Chat AI" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Chat AI</strong><span>Tekan lama karakter, ketik pertanyaanmu, dan jawaban muncul di gelembung.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/4_room_daftar.png" alt="Daftar room saya" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Room Saya</strong><span>Daftar semua room yang kamu ikuti, lengkap dengan anggotanya.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/5_room_obrolan.png" alt="Isi obrolan di room" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Obrolan Room</strong><span>Ngobrol seru bareng teman satu room, kapan saja.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/6_room_bagikan_kode.png" alt="Layar bagikan kode dan daftar anggota online" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Bagikan Kode</strong><span>Kode undangan hanya terlihat 30 detik, plus daftar anggota yang sedang online.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/7_pengingat_buat.png" alt="Membuat pengingat langkah Kapan" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Buat Pengingat</strong><span>Langkah 2 dari 3 ("Kapan?"): sekali, setiap hari, atau hari tertentu.</span></figcaption>
+          </figure>
+          <figure class="car-slide">
+            <div class="phone"><div class="phone-notch" aria-hidden="true"></div><div class="phone-screen"><img src="images/8_pengingat_daftar.png" alt="Daftar pengingat" loading="lazy" width="360" height="760"></div></div>
+            <figcaption><strong>Daftar Pengingat</strong><span>Kelola semuanya: tombol Edit, Hapus, dan saklar on/off di tiap kartu.</span></figcaption>
+          </figure>
+        </div>
+
+        <button class="carousel-btn next" id="car-next" aria-label="Geser ke screenshot berikutnya"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+      </div>
+
+      <div class="carousel-dots" id="car-dots" role="tablist" aria-label="Pilih screenshot"></div>
+    </div>
+  </section>
+
+  <!-- ============ TUTORIAL / DOKUMENTASI ============ -->
+  <section class="section tutorial" id="tutorial">
+    <div class="container">
+      <header class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Dokumentasi</span>
+        <h2>Tutorial lengkap <span class="text-gradient">dari nol</span></h2>
+        <p>Ikuti tujuh langkah berikut dan Your Friends siap menemanimu dalam hitungan menit.</p>
+      </header>
+
+      <div class="tutorial-layout">
+        <aside class="tutorial-nav" aria-label="Daftar langkah tutorial">
+          <nav>
+            <a href="#t1" class="tnav-item"><span class="tnum">1</span> Cara Install APK</a>
+            <a href="#t2" class="tnav-item"><span class="tnum">2</span> Izin yang Dibutuhkan</a>
+            <a href="#t3" class="tnav-item"><span class="tnum">3</span> Menampilkan Karakter</a>
+            <a href="#t4" class="tnav-item"><span class="tnum">4</span> Chat AI</a>
+            <a href="#t5" class="tnav-item"><span class="tnum">5</span> Room Chat</a>
+            <a href="#t6" class="tnav-item"><span class="tnum">6</span> Pengingat</a>
+            <a href="#t7" class="tnav-item"><span class="tnum">7</span> Efek &amp; Interaksi</a>
+          </nav>
+        </aside>
+
+        <div class="tutorial-content">
+
+          <!-- 1 -->
+          <article class="tut-step reveal" id="t1">
+            <div class="tut-head">
+              <span class="tut-num">1</span>
+              <h3>Cara Install APK</h3>
+            </div>
+            <p>Karena Your Friends dibagikan sebagai file APK (bukan lewat Play Store), kamu perlu mengizinkan instalasi dari luar Play Store sekali saja.</p>
+            <ol class="steps">
+              <li><strong>Unduh APK</strong> &mdash; tekan tombol "Download APK" di halaman ini dan tunggu sampai file selesai diunduh.</li>
+              <li><strong>Izinkan sumber tidak dikenal</strong> &mdash; saat membuka file, Android akan menampilkan peringatan. Pilih "Instal dari sumber tidak dikenal" / "Izinkan dari sumber ini" untuk browser atau file manager yang kamu pakai.</li>
+              <li><strong>Buka file APK</strong> &mdash; cari file <code>Your_Friends.apk</code> di folder Download, lalu ketuk.</li>
+              <li><strong>Tekan "Instal"</strong> &mdash; tunggu prosesnya selesai, lalu tekan "Buka".</li>
+            </ol>
+            <div class="callout tip"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> <div>Jika muncul peringatan Play Protect, pilih <strong>"Tetap instal"</strong> untuk melanjutkan. Ini normal untuk aplikasi di luar Play Store.</div></div>
+          </article>
+
+          <!-- 2 -->
+          <article class="tut-step reveal" id="t2">
+            <div class="tut-head">
+              <span class="tut-num">2</span>
+              <h3>Izin yang Dibutuhkan &amp; Alasannya</h3>
+            </div>
+            <p>Saat aplikasi pertama kali dijalankan, izinkan beberapa izin berikut agar semua fitur bekerja penuh:</p>
+            <ul class="perm-list">
+              <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> <div><strong>"Tampil di atas aplikasi lain"</strong><span>Agar karakter robot bisa melayang di atas semua aplikasi lain di layarmu.</span></div></li>
+              <li><i class="fa-solid fa-bell" aria-hidden="true"></i> <div><strong>Notifikasi</strong><span>Untuk menampilkan pengingat dan pesan room yang masuk &mdash; juga agar pengingat tetap berbunyi walaupun karakter ditutup.</span></div></li>
+              <li><i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i> <div><strong>"Alarm &amp; pengingat"</strong><span>Agar pengingat berbunyi tepat pada waktunya, bukan sekadar "sekitar jam itu".</span></div></li>
+              <li><i class="fa-solid fa-images" aria-hidden="true"></i> <div><strong>Akses galeri / foto</strong><span>Dipakai saat kamu mengganti gambar karakter dengan PNG/GIF dari galeri pribadimu.</span></div></li>
+            </ul>
+          </article>
+
+          <!-- 3 -->
+          <article class="tut-step reveal" id="t3">
+            <div class="tut-head">
+              <span class="tut-num">3</span>
+              <h3>Menampilkan Karakter Melayang</h3>
+            </div>
+            <div class="tut-body">
+              <div class="tut-text">
+                <ol class="steps">
+                  <li>Buka aplikasi <strong>Your Friends</strong>.</li>
+                  <li>Tekan tombol <strong>"Tampilkan Hewan"</strong> di menu utama &mdash; karakter robot langsung melayang di layar.</li>
+                  <li>Geser karakternya ke posisi mana pun yang kamu suka.</li>
+                  <li>Ingin wajah lain? Masuk ke <strong>"Pilih Karakter Baru"</strong> lalu pilih gambar PNG atau GIF dari galeri, dan atur ukurannya.</li>
+                  <li>Untuk menutupnya: tekan <strong>tombol X kecil di samping karakter</strong>, atau kembali ke aplikasi dan tekan <strong>"Hentikan Hewan"</strong>.</li>
+                </ol>
+                <div class="callout tip"><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> <div>Karakter akan tertidur ("<strong>Zzz</strong>") setelah 5 menit tidak disentuh, dan sesekali jalan atau lompat kecil sendiri &mdash; dia terasa hidup!</div></div>
+              </div>
+              <div class="phone phone-xs">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen"><img src="images/1_menu_utama.png" alt="Menu utama dengan tombol Tampilkan Hewan" loading="lazy" width="360" height="760"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="tut-step reveal" id="t4">
+            <div class="tut-head">
+              <span class="tut-num">4</span>
+              <h3>Chat AI</h3>
+            </div>
+            <div class="tut-body">
+              <div class="tut-text">
+                <ol class="steps">
+                  <li><strong>Tekan lama</strong> karakter yang melayang di layar.</li>
+                  <li>Pilih tab <strong>"Tanya AI"</strong>.</li>
+                  <li><strong>Ketik pertanyaanmu</strong> &mdash; apa saja, dari curhat sampai tanya jadwal.</li>
+                  <li>Tekan kirim, dan <strong>jawaban muncul di gelembung</strong> di samping karakter.</li>
+                </ol>
+                <div class="callout tip"><i class="fa-solid fa-lock" aria-hidden="true"></i> <div>Atur <strong>nama, panggilan, dan sifat AI</strong> lewat menu <strong>Kepribadian AI</strong>. Pengaturan ini dikunci <strong>PIN 4 angka</strong> supaya tidak diubah iseng oleh orang lain.</div></div>
+              </div>
+              <div class="phone phone-xs">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen"><img src="images/3_chat_ai.png" alt="Chat AI dengan jawaban di gelembung" loading="lazy" width="360" height="760"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="tut-step reveal" id="t5">
+            <div class="tut-head">
+              <span class="tut-num">5</span>
+              <h3>Room Chat Bareng Teman</h3>
+            </div>
+            <p>Ajak beberapa sahabatmu masuk ke satu room &mdash; semua pesannya juga muncul di gelembung karakter.</p>
+            <h4 class="sub"><i class="fa-solid fa-crown" aria-hidden="true"></i> Sebagai pemilik room</h4>
+            <ol class="steps">
+              <li>Tekan lama karakter &rarr; buka tab <strong>"Room"</strong>.</li>
+              <li>Tekan <strong>"+ Buat room"</strong>, lalu isi <strong>nama panggilan</strong> dan <strong>nama room</strong>.</li>
+              <li>Buka menu <strong>&#8942;</strong> di pojok &rarr; pilih <strong>"Bagikan kode"</strong>. Kode berformat <code>YF-XXXX-XXXX</code> hanya terlihat <strong>30 detik</strong> &mdash; langsung kirim ke temanmu!</li>
+              <li>Kelola room lewat menu &#8942;: <strong>ganti nama room</strong>, <strong>ganti kode</strong> (kode lama langsung tidak berlaku), atau <strong>"Hapus room"</strong>.</li>
+            </ol>
+            <h4 class="sub"><i class="fa-solid fa-user-plus" aria-hidden="true"></i> Sebagai teman yang diundang</h4>
+            <ol class="steps">
+              <li>Tekan lama karakter &rarr; tab <strong>"Room"</strong> &rarr; <strong>"Gabung pakai kode"</strong>.</li>
+              <li>Masukkan kode <code>YF-XXXX-XXXX</code> dari temanmu &mdash; salah kode dibatasi 10 kali per jam, jadi tulis dengan teliti.</li>
+              <li>Keluar dari room kapan saja lewat menu room.</li>
+            </ol>
+            <h4 class="sub"><i class="fa-solid fa-reply" aria-hidden="true"></i> Sehari-hari</h4>
+            <ol class="steps">
+              <li>Pesan dari semua room muncul di <strong>gelembung karakter</strong> dengan <strong>label nama room</strong>.</li>
+              <li>Balas cepat lewat tombol <strong>"Balas"</strong> di gelembung &mdash; tanpa perlu membuka room.</li>
+              <li>Lihat <strong>siapa yang online</strong> dan <strong>kapan terakhir dilihat</strong> di layar Bagikan kode / daftar anggota.</li>
+            </ol>
+            <div class="tut-gallery">
+              <div class="phone phone-xs">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen"><img src="images/4_room_daftar.png" alt="Daftar room" loading="lazy" width="360" height="760"></div>
+              </div>
+              <div class="phone phone-xs">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen"><img src="images/6_room_bagikan_kode.png" alt="Layar bagikan kode dan anggota online" loading="lazy" width="360" height="760"></div>
+              </div>
+              <div class="phone phone-xs">
+                <div class="phone-notch" aria-hidden="true"></div>
+                <div class="phone-screen"><img src="images/5_room_obrolan.png" alt="Obrolan di dalam room" loading="lazy" width="360" height="760"></div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="tut-step reveal" id="t6">
+            <div class="tut-head">
+              <span class="tut-num">6</span>
+              <h3>Pengingat</h3>
+            </div>
+            <div class="tut-body">
+              <div class="tut-text">
+                <ol class="steps">
+                  <li>Buka menu <strong>"Efek &amp; Interaksi"</strong> &rarr; pilih <strong>"Pengingat"</strong>.</li>
+                  <li>Tekan <strong>"+ Pengingat baru"</strong>.</li>
+                  <li>Isi <strong>3 langkah</strong>:
+                    <ul class="steps-inner">
+                      <li><strong>Apa?</strong> &mdash; tulis yang mau diingatkan.</li>
+                      <li><strong>Kapan?</strong> &mdash; sekali (hari ini / besok / pilih tanggal), setiap hari, atau hari tertentu seperti Senin&ndash;Jumat.</li>
+                      <li><strong>Suara</strong> &mdash; on/off, pilih suara sendiri (mp3/wav, maks 5 MB), dan getar.</li>
+                    </ul>
+                  </li>
+                  <li>Tekan <strong>"Simpan"</strong>.</li>
+                  <li>Kelola lewat kartu pengingat: tombol <strong>Edit</strong> dan <strong>Hapus</strong>, serta <strong>saklar on/off</strong> untuk mematikan sementara.</li>
+                </ol>
+                <div class="callout tip"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <div>Pengingat <strong>tetap berbunyi lewat notifikasi walaupun karakter ditutup</strong> &mdash; selama izin Notifikasi dan "Alarm &amp; pengingat" aktif.</div></div>
+              </div>
+              <div class="tut-pair">
+                <div class="phone phone-xs">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen"><img src="images/7_pengingat_buat.png" alt="Membuat pengingat, langkah Kapan" loading="lazy" width="360" height="760"></div>
+                </div>
+                <div class="phone phone-xs">
+                  <div class="phone-notch" aria-hidden="true"></div>
+                  <div class="phone-screen"><img src="images/8_pengingat_daftar.png" alt="Daftar pengingat dengan saklar" loading="lazy" width="360" height="760"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="tut-step reveal" id="t7">
+            <div class="tut-head">
+              <span class="tut-num">7</span>
+              <h3>Efek &amp; Interaksi</h3>
+            </div>
+            <p>Terakhir, bikin karaktermu benar-benar <em>jadi milikmu</em>. Buka menu <strong>"Efek &amp; Interaksi"</strong> dan atur sesukamu:</p>
+            <ul class="tweak-grid">
+              <li><i class="fa-solid fa-droplet" aria-hidden="true"></i> <div><strong>Warna gelembung &amp; teks</strong><span>Pilih kombinasi warna favoritmu.</span></div></li>
+              <li><i class="fa-solid fa-comment" aria-hidden="true"></i> <div><strong>Teks saat diketuk &amp; saat tidur</strong><span>Tentukan teks lucu yang muncul saat karakter disentuh dan "Zzz"-nya.</span></div></li>
+              <li><i class="fa-solid fa-up-down-left-right" aria-hidden="true"></i> <div><strong>Ukuran &amp; gerak karakter</strong><span>Besarkan, kecilkan, atau atur cara dia jalan dan lompat.</span></div></li>
+              <li><i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> <div><strong>Getar &amp; suara saat disentuh</strong><span>Beri umpan balik sentuhan sesuai seleramu.</span></div></li>
+              <li><i class="fa-solid fa-brain" aria-hidden="true"></i> <div><strong>Kepribadian AI</strong><span>Atur nama, panggilan, dan sifat AI &mdash; dilindungi PIN 4 angka.</span></div></li>
+              <li><i class="fa-solid fa-image" aria-hidden="true"></i> <div><strong>Gambar karakter</strong><span>Ganti dengan PNG/GIF dari galeri, ukurannya bebas diatur.</span></div></li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section faq" id="faq">
+    <div class="container container-narrow">
+      <header class="section-head reveal">
+        <span class="kicker"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> FAQ</span>
+        <h2>Pertanyaan yang <span class="text-gradient">sering muncul</span></h2>
+        <p>Belum menemukan jawabannya? Coba baca bagian Tutorial di atas.</p>
+      </header>
+
+      <div class="faq-list reveal">
+        <details class="faq-item" open>
+          <summary><i class="fa-solid fa-tag" aria-hidden="true"></i> Apakah Your Friends gratis? <span class="faq-chevron" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Ya, <strong>sepenuhnya gratis</strong>. Unduh APK-nya, pasang, dan langsung pakai semua fitur tanpa biaya.</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Kenapa minta izin "Tampil di atas aplikasi lain"? <span class="faq-chevron" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Supaya karakter bisa <strong>melayang di atas aplikasi lain</strong>. Tanpa izin ini, karakter hanya bisa tampil di dalam aplikasi Your Friends sendiri dan tidak bisa menemanimu di aplikasi lain.</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Apakah kode room aman? <span class="faq-chevron" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Ya. Kode <strong>selalu tersamar</strong> menjadi <code>YF-&bull;&bull;&bull;&bull;-&bull;&bull;&bull;&bull;</code> dan hanya terlihat <strong>30 detik</strong> saat kamu membuka layar Bagikan. Salah memasukkan kode dibatasi <strong>10 kali per jam</strong>, dan pemilik bisa <strong>mengganti kode kapan saja</strong> &mdash; kode lama langsung tidak berlaku.</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary><i class="fa-solid fa-bell-slash" aria-hidden="true"></i> Pengingat tidak berbunyi, kenapa? <span class="faq-chevron" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p>Pastikan tiga hal: izin <strong>Notifikasi</strong> aktif, izin <strong>"Alarm &amp; pengingat"</strong> aktif, dan saklar pengingatnya dalam keadaan <strong>on</strong>. Kalau ketiganya sudah aktif dan tetap tidak berbunyi, cek juga apakah suara pengingatnya diatur on di langkah "Suara".</p></div>
+        </details>
+
+        <details class="faq-item">
+          <summary><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Android minimal versi berapa? <span class="faq-chevron" aria-hidden="true"></span></summary>
+          <div class="faq-answer"><p><strong>Android 7.0 (Nougat)</strong> ke atas. Semua HP yang dirilis dalam beberapa tahun terakhir pasti sudah mendukung.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <a href="#hero" class="brand">
+      <img src="images/0_ikon_aplikasi.png" alt="Logo Your Friends" class="brand-logo" width="36" height="36" loading="lazy">
+      <span class="brand-name">Your&nbsp;<span class="text-gradient">Friends</span></span>
+    </a>
+    <p class="footer-slogan">Asisten Teman Yang Siap Membantumu Mengudara</p>
+    <p class="footer-copy">&copy; 2026 vnxytech</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
