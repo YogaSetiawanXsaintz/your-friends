@@ -7,7 +7,13 @@
    const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
    Kalau kosong (""), tombol tampil NONAKTIF dengan label "Segera hadir".
    Kalau diisi, tombol otomatis AKTIF dan mengarah ke link tersebut. */
-const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
+const DOWNLOAD_URL = "";
+
+/* ---- KONFIGURASI AI PREMIUM (ubah di sini) ----
+   Isi dengan link aktivasi/langganan AI Premium (jika ada).
+   Kalau kosong (""), tombol "Aktifkan AI Premium" tampil NONAKTIF
+   dengan label "Segera hadir". Kalau diisi, tombol otomatis AKTIF. */
+const PREMIUM_URL = "";
 
 /* ============================================================ */
 
@@ -34,6 +40,30 @@ const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends
       btnDownload.setAttribute("aria-disabled", "true");
       if (dlStatus) {
         dlStatus.innerHTML = '<i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> Segera hadir';
+      }
+    }
+  }
+
+  /* ---------- Tombol AI Premium ---------- */
+  const btnPremium = document.getElementById("btn-premium");
+  const premiumStatus = document.getElementById("premium-status");
+
+  if (btnPremium) {
+    if (PREMIUM_URL && PREMIUM_URL.trim() !== "") {
+      // Aktif
+      btnPremium.href = PREMIUM_URL;
+      btnPremium.classList.remove("is-disabled");
+      btnPremium.setAttribute("aria-disabled", "false");
+      if (premiumStatus) {
+        premiumStatus.innerHTML = '<i class="fa-solid fa-circle-check" aria-hidden="true"></i> Aktif — lanjutkan pembayaran di aplikasi';
+      }
+    } else {
+      // Nonaktif
+      btnPremium.removeAttribute("href");
+      btnPremium.classList.add("is-disabled");
+      btnPremium.setAttribute("aria-disabled", "true");
+      if (premiumStatus) {
+        premiumStatus.innerHTML = '<i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> Segera hadir';
       }
     }
   }
@@ -70,7 +100,7 @@ const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends
   }
 
   /* ---------- Scrollspy: menu utama ---------- */
-  const mainSections = ["fitur", "galeri", "tutorial", "faq"]
+  const mainSections = ["fitur", "premium", "galeri", "tutorial", "faq"]
     .map(function (id) { return document.getElementById(id); })
     .filter(Boolean);
 
