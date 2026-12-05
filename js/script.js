@@ -7,7 +7,7 @@
    const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
    Kalau kosong (""), tombol tampil NONAKTIF dengan label "Segera hadir".
    Kalau diisi, tombol otomatis AKTIF dan mengarah ke link tersebut. */
-const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
+const DOWNLOAD_URL = "https://download2285.mediafire.com/3bfgj5t7uscgDvUNH5mfkchEyyLXEgEg62T2BTQx-5Hy9gqwCMIu31p9fANmm2hHyC_c6LkKgUL0uYMR2dpRgCMzfO0x7djzAwFERvrKy-3YisC0Qz5KH5SBxvXdjbK-ohqbHkSF6G-3hCL3ZBAV3J9_fI2Bv_t4KW-xZepN4VcAxDE/41cottzefcy3vpr/Your+Friends.apk";
 
 /* ---- KONFIGURASI AI PREMIUM (ubah di sini) ----
    Isi dengan link aktivasi/langganan AI Premium (jika ada).
