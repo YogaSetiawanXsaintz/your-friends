@@ -7,7 +7,7 @@
    const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
    Kalau kosong (""), tombol tampil NONAKTIF dengan label "Segera hadir".
    Kalau diisi, tombol otomatis AKTIF dan mengarah ke link tersebut. */
-const DOWNLOAD_URL = "";
+const DOWNLOAD_URL = "http://www.mediafire.com/file/41cottzefcy3vpr/Your_Friends.apk";
 
 /* ---- KONFIGURASI AI PREMIUM (ubah di sini) ----
    Isi dengan link aktivasi/langganan AI Premium (jika ada).
